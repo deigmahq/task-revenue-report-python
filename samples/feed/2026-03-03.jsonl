@@ -1,0 +1,2 @@
+{"event_id": "pay_1007", "account": "acme", "amount_cents": 77000, "occurred_on": "2026-03-03"}
+{"event_id": "pay_1008", "account": "birch", "amount_cents": 21500, "occurred_on": "2026-03-03"}

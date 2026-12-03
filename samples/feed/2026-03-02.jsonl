@@ -1,0 +1,4 @@
+{"event_id": "pay_1004", "account": "acme", "amount_cents": 62000, "occurred_on": "2026-03-02"}
+{"event_id": "pay_1005", "account": "birch", "amount_cents": 150000, "occurred_on": "2026-03-02"}
+{"event_id": "pay_1006", "account": "cobalt", "amount_cents": 38000, "occurred_on": "2026-03-02"}
+{"event_id": "pay_1003", "account": "cobalt", "amount_cents": 91500, "occurred_on": "2026-03-01"}
